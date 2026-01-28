@@ -1,0 +1,30 @@
+# === 绝对禁止的 AI 惯用词 (AI Clichés) ===
+empower (赋能)
+leverage (利用/杠杆)
+game-changer (颠覆者/改变游戏规则)
+double-edged sword (双刃剑)
+tapestry (织锦/画卷)
+delve (钻研/深入探究)
+landscape (景观/格局)
+testament (证明/遗嘱)
+realm (领域/王国)
+unlock (解锁/释放)
+unleash (释放)
+fostering (培养)
+nuance (细微差别)
+democratize (民主化)
+paradigm shift (范式转移)
+
+# === 禁止的正确的废话 (Correct Nonsense) ===
+In conclusion (综上所述)
+It is important to note (值得注意的是)
+With the rapid development of (随着...的飞速发展)
+In today's digital age (在当今数字时代)
+Opportunities and challenges coexist (机遇与挑战并存)
+Let's dive in (让我们开始吧)
+buckle up (系好安全带)
+
+# === 禁止的句式结构 (Banned Structures) ===
+not ... but ... (不是...而是... -> 改为直接肯定句)
+not only ... but also ... (不仅...而且... -> 改为递进或分句)
+While ..., ... (虽然...但是... -> 尽量少用转折，多用直陈)
