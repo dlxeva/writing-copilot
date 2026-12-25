@@ -1,4 +1,4 @@
-> **当前独立写作 Skill： [Article Distiller · 观点蒸馏 v2.6](article-distiller/)** — 面向中文非虚构文章的起稿、改稿与诊断。
+> **当前独立写作 Skill： [Article Distiller · 观点蒸馏 v2.7](article-distiller/)** — 面向中文非虚构文章的起稿、改稿与诊断。
 >
 > 下方保留仓库原有写作系统说明。
 
